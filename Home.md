@@ -12,6 +12,7 @@ https://camouf.ru/club/user/1/blog/77/
 добавляем result_modifier.php
 
 `
+
 <?if (!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED!==true)die();?>
 
 <?
