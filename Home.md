@@ -11,7 +11,7 @@ https://camouf.ru/club/user/1/blog/77/
 ### Компонент: catalog.section.list иерархический вид
 добавляем result_modifier.php
 
-`
+```
 
 <?if (!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED!==true)die();?>
 
@@ -45,7 +45,7 @@ foreach ($arResult["SECTIONS"] as $key => $arSection)
 $arResult["SECTIONS"] = $arSections;
 ?>
 
-`
+```
 ### Безопасность
 http://marketplace.1c-bitrix.ru/solutions/bitrix.xscan/ - поиск троянов
 
