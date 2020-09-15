@@ -8,3 +8,5 @@ https://camouf.ru/club/user/1/blog/202/
 https://camouf.ru/club/user/1/blog/77/
 
 Компонент можно штатный использовать, просто в настройках галку поставить "Использовать совместимость с предыдущим шаблоном"
+### Безопасность
+http://marketplace.1c-bitrix.ru/solutions/bitrix.xscan/ - поиск троянов
