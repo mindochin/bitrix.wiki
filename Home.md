@@ -67,6 +67,10 @@ http://marketplace.1c-bitrix.ru/solutions/sng.secure/ - поиск вирусо�
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_URI} !\..+$
   RewriteRule ^(.*)$ $1/ [L,R=301]
+  # http to https
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 	
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-l
