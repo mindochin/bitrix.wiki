@@ -81,3 +81,6 @@ http://marketplace.1c-bitrix.ru/solutions/sng.secure/ - поиск вирусо�
 </IfModule>
 
 ```
+
+### Подключение ресурса sftp/ssh как сетевого диска в Виндовс 10
+https://github.com/billziss-gh/sshfs-win
